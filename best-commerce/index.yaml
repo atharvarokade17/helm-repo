@@ -1,0 +1,25 @@
+apiVersion: v1
+entries:
+  payments:
+  - apiVersion: v2
+    appVersion: 1.0.0
+    created: "2025-08-10T20:32:16.376679+05:30"
+    description: A Helm chart for Kubernetes
+    digest: 0fe1781b4d33006bf8030fb792d32055f2fdcf39f9b9c13b17de8866436dd13e
+    name: payments
+    type: application
+    urls:
+    - payments-0.1.0.tgz
+    version: 0.1.0
+  shipping:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2025-08-10T20:32:16.377+05:30"
+    description: A Helm chart for Kubernetes
+    digest: adb19f0062fb860add3f730638b93a256bdbd4ea89c9018caad1e605eee31ad7
+    name: shipping
+    type: application
+    urls:
+    - shipping-0.1.0.tgz
+    version: 0.1.0
+generated: "2025-08-10T20:32:16.375596+05:30"
